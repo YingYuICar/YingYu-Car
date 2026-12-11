@@ -3,10 +3,10 @@
   "versionName": "1.0.7",
   "updateTitle": "影驭Car 更新",
   "updateContent": [
-    "1.23456789",
+    "1.更新内容",
     "2. 123456",
     "3. 1234"
   ],
-  "downloadUrl": "123",
+  "downloadUrl": "x下载地址",
   "forceUpdate": false
 }
