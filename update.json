@@ -1,11 +1,11 @@
 {
-  "versionCode": 1000514,
-  "versionName": "2.71.261212",
+  "versionCode": 1001514,
+  "versionName": "2.71.261217",
   "updateTitle": "影驭Car 更新测试",
   "updateContent": [
     "1.更新内容",
-    "2. 123456",
-    "3. 1234"
+    "2.更新测试",
+    "3.忽略即可"
   ],
   "downloadUrl": "https://pan.quark.cn/s/5b9eae26080b",
   "forceUpdate": false
