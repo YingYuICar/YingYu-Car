@@ -4,18 +4,18 @@
   "releases": [
     {
       "versionName": "2.72.261218",
-      "versionCode": 1000523,
+      "versionCode": 523,
       "date": "12-18",
       "packageType": "整包",
       "highlights": [
-        "长截图和放大查看时更清晰：按当前可见区域补一份全分辨率图，放大后不再糊成一片",
-        "移除语音控车栏未学习黄色提示",
-        "右上角更新浮窗背景跟随主题卡片色"
+        
+    
+        
       ]
     },
     {
       "versionName": "2.72.261216",
-      "versionCode": 1000522,
+      "versionCode": 522,
       "date": "12-16",
       "packageType": "整包",
       "highlights": ["移除设置页可折叠卡片周围的边框线"]
