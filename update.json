@@ -1,11 +1,11 @@
 {
-  "versionCode": 1000514,
+  "versionCode": 1000531,
   "versionName": "2.71.261217",
-  "updateTitle": "影驭Car 更新测试",
+  "updateTitle": "影驭Car 更新",
   "updateContent": [
-    "1.更新内容",
-    "2.更新测试",
-    "3.忽略即可"
+    "1.新增奇瑞汽车直连登录的方式。",
+    "2.优化了一些bug。",
+  
   ],
   "downloadUrl": "https://pan.quark.cn/s/5b9eae26080b",
   "forceUpdate": false
